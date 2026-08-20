@@ -1,0 +1,45 @@
+IT SUPPORT, HARDWARE STANDARDS & SERVICE LEVEL AGREEMENT (SLA)
+
+Document Type: Enterprise Information Technology Policy
+Version: 2.0
+Effective Date: January 1, 2026
+
+1. Purpose and Scope
+The Enterprise IT Support Organization provides technical assistance, hardware provisioning, network infrastructure support, software license management, and incident resolution for all global staff.
+
+2. IT Service Desk Access Channels
+- IT Self-Service Portal & MCP Integration: Submit tickets directly through the web portal or via natural language commands using the AI Knowledge Assistant.
+- Instant Chatbot: Available 24/7 on Slack (`#it-support-desk`) and Microsoft Teams.
+- Urgent Telephone Hotline: Available 24/7 for Severity 1 (Critical) incidents at +1-800-555-0199 (US) or +91-80-555-0199 (APAC).
+- Walk-in IT Kiosks: Available on all major campus floors from 9:00 AM to 5:00 PM local time.
+
+3. Incident Priority Levels and SLA Resolution Matrix
+- Critical (P1): Major enterprise-wide outage, loss of core infrastructure, or active cybersecurity threat.
+  * Response Time: < 15 minutes | Resolution Target: < 4 hours | Continuous 24/7 engagement.
+- High (P2): Significant disruption preventing an entire team or key business function from operating; VPN failures affecting multiple users.
+  * Response Time: < 1 hour | Resolution Target: < 8 business hours.
+- Medium (P3): Partial loss of functionality with an existing workaround; non-critical software issues.
+  * Response Time: < 4 business hours | Resolution Target: < 24 business hours.
+- Low (P4): Routine service requests, general inquiries, or minor desktop configuration adjustments.
+  * Response Time: < 8 business hours | Resolution Target: < 48 business hours.
+
+4. Corporate VPN & Remote Access Troubleshooting
+- Supported VPN Client: GlobalProtect / Cisco AnyConnect with mandatory Multi-Factor Authentication (MFA Duo Push).
+- Troubleshooting Steps for VPN Connection Failures:
+  Step 1: Check your local internet connectivity by opening a browser and verifying external websites load.
+  Step 2: Disconnect, wait 10 seconds, and re-launch the VPN client.
+  Step 3: Clear DNS cache (Windows: `ipconfig /flushdns` in command prompt; macOS: `sudo dscacheutil -flushcache`).
+  Step 4: Ensure your corporate laptop time and time zone are set to automatic synchronization (time drift prevents MFA token validation).
+  Step 5: If connection errors persist (e.g., Error 403, Gateway Unreachable), submit a High Priority IT Support Ticket specifying the error message, your location, and IP address.
+
+5. Identity, Passwords & Access Management
+- Password Requirements: Minimum 14 characters, containing uppercase letters, lowercase letters, numbers, and symbols. Passwords must not contain employee names or predictable sequences.
+- Password Expiry: Rotated every 90 days. Account lockouts occur after 5 consecutive failed attempts.
+- Self-Service Password Reset (SSPR): Available at `https://identity.enterprise.com/reset` using registered MFA phone/authenticator.
+- Access Requests: Role-based permissions for GitHub repositories, AWS IAM, Jira projects, or Confluence spaces require manager approval via the IT Identity Portal.
+
+6. Hardware Provisioning & Refresh Lifecycle
+- Standard Engineering Hardware: 16-inch Apple MacBook Pro (M3 Max / 32GB RAM / 1TB SSD) or Dell XPS 15 (Intel Core i9 / 32GB RAM / 1TB SSD).
+- Standard Business Hardware: ThinkPad X1 Carbon or MacBook Air (M3 / 16GB RAM).
+- Hardware Refresh Policy: Laptops are automatically scheduled for hardware refresh every 36 months (3 years).
+- Lost or Stolen Equipment: Must be reported to the IT Security Incident Response Team within 2 hours for immediate remote data wipe.

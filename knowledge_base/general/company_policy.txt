@@ -1,0 +1,33 @@
+COMPANY POLICIES & CODE OF BUSINESS CONDUCT
+
+Document Type: Enterprise Policy Framework
+Version: 2.0
+Effective Date: January 1, 2026
+
+1. Professional Code of Conduct
+All employees, contractors, and consultants are required to act with utmost professionalism, honesty, and respect. Workplace harassment, discrimination, bullying, or retaliation of any kind is strictly prohibited. The company maintains an open-door policy, and concerns can be reported to Human Resources or confidentially through the Ethics & Whistleblower Hotline.
+
+2. Equal Employment Opportunity & Anti-Harassment
+The organization provides equal employment opportunities to all individuals regardless of race, color, religion, gender, sexual orientation, gender identity, national origin, age, disability, or veteran status. Any form of discriminatory behavior or unlawful harassment will result in prompt disciplinary action, up to and including termination of employment.
+
+3. Conflict of Interest & Outside Activities
+Employees must avoid situations where personal interests conflict or appear to conflict with company interests. Outside employment, consulting engagements, or board memberships must be disclosed in advance and approved by the Legal & Compliance department.
+
+4. Confidentiality, Intellectual Property & Non-Disclosure
+All proprietary source code, technical architectures, product documentation, customer lists, financial metrics, and strategic business plans are confidential company assets. Employees must strictly protect confidential information and never disclose or distribute it to unauthorized internal or external parties. All inventions, software, and creative works produced during employment remain the exclusive intellectual property of the company.
+
+5. Hybrid & Remote Work Guidelines
+The organization operates under a flexible hybrid working framework:
+- Standard Hybrid Schedule: Employees in hybrid roles typically work 3 days in their designated office and 2 days remotely per week.
+- Fully Remote Roles: Employees designated as fully remote must maintain a dedicated, ergonomic home workspace and a high-speed secure internet connection (minimum 50 Mbps).
+- Work-from-Home Stipend: Eligible new hires receive a one-time ergonomic home office allowance of up to $500 (or local currency equivalent) for monitors, chairs, or desk accessories.
+- Core Availability: Remote employees must remain reachable on corporate messaging tools (Slack/Teams) and email during core working hours.
+
+6. Acceptable Use of Corporate Assets & Systems
+- Company-issued laptops, mobile phones, email accounts, and communication tools are provided primarily for business activities.
+- Incidental personal use is permitted provided it does not compromise network performance, violate security policies, or interfere with work responsibilities.
+- The installation of unapproved software, peer-to-peer file sharing tools, or unauthorized browser extensions on company hardware is strictly prohibited.
+- Company systems are subject to routine administrative monitoring and auditing in accordance with applicable laws.
+
+7. Whistleblower Protection & Compliance Reporting
+Employees who report suspected violations of law, financial irregularities, data breaches, or policy breaches in good faith are protected from any form of retaliation or adverse employment action.
