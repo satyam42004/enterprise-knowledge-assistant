@@ -9,6 +9,10 @@ def load_documents(knowledge_base_path: str) -> list[Document]:
     """
 
     knowledge_base = Path(knowledge_base_path)
+    if not knowledge_base.is_absolute() and not knowledge_base.exists():
+        fallback_path = Path(__file__).resolve().parent.parent / knowledge_base_path
+        if fallback_path.exists():
+            knowledge_base = fallback_path
 
     documents = []
 

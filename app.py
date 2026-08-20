@@ -370,7 +370,7 @@ def get_vector_store_count():
 
 
 def get_sqlite_tickets():
-    db_path = Path("data/tickets.db")
+    db_path = Path(__file__).resolve().parent / "data" / "tickets.db"
     if not db_path.exists():
         return []
     try:

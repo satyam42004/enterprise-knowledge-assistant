@@ -4,7 +4,7 @@ from pathlib import Path
 from fastmcp import FastMCP
 
 
-DB_PATH = Path("data/tickets.db")
+DB_PATH = Path(__file__).resolve().parent.parent / "data" / "tickets.db"
 
 mcp = FastMCP(
     "Enterprise Ticket System"

@@ -4,6 +4,11 @@ from langchain_core.documents import Document
 from rag.embeddings import EmbeddingModel
 
 
+from pathlib import Path
+
+DEFAULT_CHROMA_DIR = str(Path(__file__).resolve().parent.parent / "data" / "chroma")
+
+
 class VectorStore:
     """
     ChromaDB-based vector store for the enterprise knowledge base.
@@ -11,11 +16,18 @@ class VectorStore:
 
     def __init__(
         self,
-        persist_directory: str = "./data/chroma",
+        persist_directory: str = DEFAULT_CHROMA_DIR,
         collection_name: str = "enterprise_knowledge",
     ):
+        target_dir = Path(persist_directory)
+        if not target_dir.is_absolute():
+            # Check if relative to cwd exists, otherwise resolve relative to project root
+            if not target_dir.exists():
+                target_dir = Path(__file__).resolve().parent.parent / persist_directory
+        resolved_path = str(target_dir.resolve())
+
         self.client = chromadb.PersistentClient(
-            path=persist_directory
+            path=resolved_path
         )
 
         self.collection = self.client.get_or_create_collection(
