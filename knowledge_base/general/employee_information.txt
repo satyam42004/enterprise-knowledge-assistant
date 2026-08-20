@@ -1,34 +1,31 @@
-EMPLOYEE INFORMATION, BENEFITS & CAREER DEVELOPMENT
+ZENSAR TECHNOLOGIES - EMPLOYEE BENEFITS, LEARNING & TOTAL REWARDS
 
 Document Type: Human Resources & Total Rewards Guide
-Version: 2.0
+Organization: Zensar Technologies Limited (RPG Enterprises)
+Version: 3.1
 Effective Date: January 1, 2026
 
-1. Standard Working Schedule & Core Hours
-- Standard Work Week: Monday through Friday, 40 hours per week (typically 9:00 AM to 6:00 PM local time with a 1-hour meal break).
-- Core Collaboration Hours: 10:00 AM to 4:00 PM local time, during which team members are expected to be available for cross-functional meetings, standups, and customer touchpoints.
-- Flexible Hours: Shift adjustments and flexible hours may be arranged with manager approval, provided business requirements are met.
+1. Standard Working Schedule & Working Hours
+- Work Week: Monday through Friday, 40 hours per week (typically 9:00 AM to 6:00 PM local time with a 1-hour lunch break).
+- Flexible Timing: Available with manager approval based on project deliverables and client timezone alignment.
 
-2. Comprehensive Healthcare & Wellness Benefits
-- Medical, Dental, and Vision Insurance: Comprehensive health coverage for full-time employees and eligible dependents, effective from the first day of the calendar month following hire.
-- Mental Health & Wellbeing: 24/7 confidential Employee Assistance Program (EAP) providing up to 8 free counseling sessions per year per employee/family member.
-- Wellness Reimbursement: Up to $50 (or INR 4,000) per month reimbursable for gym memberships, fitness trackers, yoga sessions, or health app subscriptions.
-- Annual Executive Health Checkup: Fully sponsored annual comprehensive health screening for employees aged 30 and above.
+2. Healthcare & Insurance Benefits
+- Group Medical Insurance: Comprehensive hospitalization coverage of INR 5,00,000 to INR 10,00,000 for employee, spouse, children, and dependent parents.
+- Group Term Life Insurance: 3x annual CTC provided at zero cost to the employee.
+- Group Personal Accident Cover: 24/7 worldwide personal accident insurance.
+- Employee Assistance Program (EAP): 24/7 confidential psychological counseling and mental wellbeing support via the RPG Wellness Program.
+- Annual Health Checkup: Fully sponsored annual health screening for employees aged 35 and above.
 
-3. Retirement Savings & Financial Benefits
-- 401(k) / Provident Fund Match: The company matches 100% of employee contributions up to 5% of annual base salary with immediate vesting.
-- Life & Accidental Insurance: Term life insurance equal to 3x annual base salary provided at no cost to the employee.
-- Employee Stock Purchase Plan (ESPP): Eligible employees may purchase company stock at a 15% discount through payroll deductions.
+3. Learning, Certifications & RPG Academy (ZenU)
+- ZenU (Zensar University) & RPG Academy: Continuous learning portal providing free access to Coursera, Udemy, Pluralsight, and internal AI training modules.
+- Cloud & AI Certification Sponsorship: 100% reimbursement for completed certifications in AWS, Azure, GCP, LangChain/LangGraph, Databricks, and Kubernetes.
+- Certification Cash Awards: Employees receive special recognition bonuses upon completing premier architect certifications.
 
-4. Learning, Certifications & Professional Development
-- Annual Learning Budget: Every full-time employee receives an annual learning allowance of $1,500 (or INR 1,20,000) for approved courses, books, and industry conferences.
-- Cloud & AI Certification Sponsorship: 100% cost reimbursement plus cash milestone bonuses ($300 to $1,000) upon achieving AWS, Azure, GCP, LangChain, or Kubernetes professional certifications.
-- Internal AI Academy: Access to specialized internal workshops covering LangGraph, Agentic AI, Prompt Engineering, RAG Architectures, and Multi-Agent Orchestration.
+4. Performance Management & Career Growth
+- Appraisal Cycles: Bi-annual performance reviews (Mid-year check-in in October, Annual review in April).
+- Career Paths: Defined tracks for Technical Architects, Engineering Leads, Delivery Managers, and Domain Consultants.
 
-5. Performance Appraisal & Career Progression
-- Appraisal Cycle: Bi-annual performance assessments conducted in June (mid-year check-in) and December (annual review).
-- Evaluation Criteria: Goals achievement, technical excellence, leadership competencies, collaboration, and client satisfaction.
-- Promotion Windows: Formal promotions and compensation adjustments take effect on April 1 and October 1 annually.
-
-6. Relocation & Transfer Support
-Employees transferring across domestic or international offices are supported with relocation allowances, temporary housing (up to 30 days), visa processing, and relocation advisory services.
+5. Financial Benefits & Provident Fund
+- Provident Fund (PF) & Gratuity: Fully compliant statutory benefits with matching company PF contributions.
+- National Pension Scheme (NPS): Tax-efficient corporate NPS benefit option.
+- Employee Recognition: Quarterly 'Spot Awards', 'Star of the Month', and annual 'RPG Oscars'.
